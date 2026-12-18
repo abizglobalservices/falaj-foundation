@@ -4,7 +4,7 @@ Static archival copy of the Falaj Foundation charity website, extracted from the
 
 - Source URL: https://fearless-championship-917407.framer.app/
 - Canonical domain in the original HTML: https://falaj-charity.framer.website/
-- Live copy: https://abizglobalservices.github.io/falaj-foundation/?v=1
+- Live copy: https://abizglobalservices.github.io/falaj-foundation/?v=2
 - Pages: 21 (Home, Causes, Donate, Impact, Stories, Volunteer, Contact, 8 cause detail pages, 6 story detail pages)
 
 ## Legal note
